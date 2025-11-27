@@ -1,0 +1,31 @@
+{
+  "name": "qa-insurance-automation",
+  "version": "1.0.0",
+  "description": "AI-Assisted UI Automation Framework using Browser MCP + Playwright - Built 90% Faster",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:report": "npx playwright show-report",
+    "allure:generate": "npx allure generate ./allure-results -o ./allure-report",
+    "allure:open": "npx allure open ./allure-report"
+  },
+  "keywords": [
+    "playwright",
+    "automation",
+    "testing",
+    "mcp",
+    "browser-automation",
+    "ai-assisted"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^22.15.21",
+    "allure-playwright": "^3.2.2"
+  },
+  "dependencies": {
+    "playwright": "^1.56.1"
+  }
+}
+
